@@ -1,0 +1,56 @@
+{
+  "name": "qr-code-generator",
+  "private": true,
+  "version": "0.0.0",
+  "description": "A 100% client-side QR code generator with custom colors, transparent background, center logo, and PNG/SVG export. Nothing leaves the browser.",
+  "license": "MIT",
+  "author": "Anthony Perotti",
+  "homepage": "https://github.com/AnthonyPerotti/QRCode-Generator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnthonyPerotti/QRCode-Generator.git"
+  },
+  "keywords": [
+    "qr-code",
+    "qrcode",
+    "generator",
+    "react",
+    "typescript",
+    "vite",
+    "svg",
+    "png",
+    "client-side"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.1",
+    "@types/three": "^0.185.1",
+    "bambu-3mf": "^0.1.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "tailwindcss": "^4.3.1",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@types/node": "^22.10.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.20.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^15.15.0",
+    "typescript": "~5.7.3",
+    "typescript-eslint": "^8.24.0",
+    "vite": "^6.2.0"
+  }
+}

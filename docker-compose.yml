@@ -1,0 +1,9 @@
+services:
+  qrcode-pro:
+    build: .
+    container_name: qrcode-pro
+    ports:
+      - "3210:80"
+    restart: unless-stopped
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
